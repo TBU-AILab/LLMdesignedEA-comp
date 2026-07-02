@@ -1,0 +1,9 @@
+Algorithm,Total_Score,Max_Possible_Score,Score_Percentage,Average_Score_Per_Function,Rank,Disqualified,Status
+AMGE,23.99999893404779,24,100.0,1.0,1,False,Eligible
+MCE-SHADE,22.57299109372862,24,94.05,0.9405,2,True,Disqualified - black-box rule violation
+EO-BIPOP-CMA-CDR,21.92537480443101,24,91.36,0.9136,3,False,Eligible
+ARES-LSHADE,20.85944888055607,24,86.91,0.8691,4,True,Disqualified - black-box rule violation
+LLM-SHADE-MIXED,20.52078986807543,24,85.5,0.855,5,True,Disqualified - black-box rule violation
+MISA-LSRTDE,19.52248233239049,24,81.34,0.8134,6,True,Disqualified - black-box rule violation
+LLM-Guided Discovery of Complementary Metaheuristic Operators with Adaptive Composition on the GNBG Benchmark,17.437153134337795,24,72.65,0.7265,7,False,Eligible
+LLM-Assisted Differential Evolution for GNBG Optimization,4.832749599087919,24,20.14,0.2014,8,False,Eligible
