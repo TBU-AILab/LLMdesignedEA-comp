@@ -67,3 +67,4 @@ The algorithms will be ranked on the basis of their mean value on each function.
 
 The competition results and certificates are now available in the [competition_results](competition_results/) subfolder
 * [GECCO 2025](competition_results/GECCO2025/)
+* [GECCO 2026](competition_results/GECCO2026/)
